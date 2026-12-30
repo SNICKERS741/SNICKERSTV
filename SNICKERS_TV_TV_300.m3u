@@ -5,6 +5,8 @@ https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/d9RN6jEYWiL28WIDmZ
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=1gKPyKtITEgiqdPEWn_A_Q&e=2098630325&scheme=https
 #EXTINF:-1 tvg-id="Russia1.ru@HD" group-title="Федеральные",Россия 1
 https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=VYHCImIhFNISmOSIDNdfKQ&e=2098630472&scheme=https
+#EXTINF:-1 tvg-name="Матч ТВ" group-title="Федеральные",Матч ТВ
+https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-320.m9.rutube.ru/eXgTBSUUjP3BmjmIhnoCKg/1799246081/11bbbec75a2ceb8cf446ad16813c6eec/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="NTV.ru@HD" group-title="Федеральные",НТВ
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=QO8dqQF02r3VkGA1Cdd9zw&e=2098630614&scheme=https
 #EXTINF:-1 tvg-id="Channel5.ru@SD" group-title="Федеральные",Пятый канал
