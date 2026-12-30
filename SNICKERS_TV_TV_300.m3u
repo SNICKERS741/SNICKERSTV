@@ -14,7 +14,7 @@ http://185.23.80.23:8080/REN/index.m3u8
 #EXTINF:-1 tvg-id="STS.ru@HD" group-title="Федеральные",СТС
 http://tshift-1.telecoma.tv/sts/index.m3u8
 #EXTINF:-1 tvg-id="TNT.ru@HD" group-title="Федеральные",ТНТ
-http://45.153.24.78/TNT/index.m3u8
+https://river-3-351.rtbcdn.ru/stream/genetta-412.ntv.rutube.ru/6xVns2vPqlEIFmKQ_FeAag/1799240522/546602986e6a424d74d594876ddb3f04/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="TV3.ru@HD" group-title="Федеральные",ТВ-3
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=ptb_Ik2QSyC1u5tBrn_jzQ&e=2098631630&scheme=https
 #EXTINF:-1 tvg-id="Domashniy.ru@SD" group-title="Федеральные",Домашний
@@ -125,8 +125,8 @@ http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru@SD" group-title="Развлекательные",Subbota! (1080p)
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
-#EXTINF:-1 tvg-id="Subbota.ru@SD" group-title="Развлекательные",Subbota! (576p)
-http://217.114.191.150/Subbota/index.m3u8
+#EXTINF:-1 tvg-id="Subbota.ru@SD" group-title="Развлекательные",Subbota! (720p)
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-411.ntv.rutube.ru/exmp6cPYXkAtC9OLWdCYbw/1799240997/310744c10a5809da38aa445c952976da/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru@HD" group-title="Развлекательные",Subbota! HD (1080p)
 http://stream.mcquack.net/269/index.m3u8
 #EXTINF:-1 tvg-id="Subbota.ru@SD" group-title="Развлекательные",Subbota! SD (576p)
@@ -162,7 +162,7 @@ https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" group-title="Развлекательные",viju TV1000 action
 https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ru@SD" group-title="Детские",Nickelodeon
-http://stream.mcquack.net/443/index.m3u8
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/_8uYGz4rp0yvdLA3Qz6IAA/1799241108/e902c1a059034a1537430b2aa5aedece/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="NicktoonsCIS.ru@SD" group-title="Детские",Nicktoons
 https://stream8.cinerama.uz/1502/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJr.ru@SD" group-title="Детские",Nick Jr.
@@ -187,6 +187,12 @@ http://88.212.15.50/live/test_karusel/playlist.m3u8
 http://flussonic.linkintel.ru/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Детские",Carousel (576p)
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
+#EXTINF:-1 tvg-id="SmaylikTV.ru@SD" group-title="Детские",Смайл ТВ (720p)
+https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-304.m9.rutube.ru/IBUHdLsTqq9LO4OHauXrvA/1799241224/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
+#EXTINF:-1 tvg-id="Multimashn.ru@HD" group-title="Детские",МУЛЬТИМЕЙШН (1080p)
+https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-411.ntv.rutube.ru/tslH3BGRn9Yva7vpHq3kiQ/1799241410/bc2933d28daf33f5a68257ebc72787cd/1080p_stream.m3u8
+#EXTINF:-1 tvg-id="Animach.ru@HD" group-title="Детские",Анимач (1080p)
+https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-314.m9.rutube.ru/HNaDzWvJPBNXX-eI7yuFrg/1799241639/b3019a8983105f5e33f038246f860c32/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="CarouselInternational.ru@SD" group-title="Детские",Carousel International (576p)
 https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Детские",Carousel SD (576p)
@@ -337,6 +343,8 @@ https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas.ru@SD" group-title="Кино",Kinouzhas (576p)
 http://stream.mcquack.net/278/index.m3u8
+#EXTINF:-1 tvg-id="Indiyskiy.ru@SD" group-title="Кино",Индийский (720p)
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-312.m9.rutube.ru/15-77jQRGYdj-9N_JNna2w/1799241883/8b077d20877c0cd70b5bc4a090b9f37e/720p_stream.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas.ru@SD" group-title="Кино",Kinouzhas (576p)
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" group-title="Кино",Mosfilm Gold Collection (576p)
@@ -499,6 +507,8 @@ https://stream8.cinerama.uz/1409/tracks-v1a1/mono.m3u8
 https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="DomashnieZhivotnye.ru@SD" group-title="Познавательные",Domashnie Zhivotnye (576p)
 https://stream8.cinerama.uz/1426/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Obrazovach.ru@HD" group-title="Познавательные",Образовач (1080p)
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/XQBo-bpGtTjiMo7f2DMnJQ/1799241740/eddcc86d1dee0b5def546ea388eb38ea/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="FoodNetwork.ru@SD" group-title="Познавательные",Food Network (1080p)
 http://stream.mcquack.net/298/index.m3u8
 #EXTINF:-1 tvg-id="FoodTime.ru@SD" group-title="Познавательные",FoodTime (1080p)
