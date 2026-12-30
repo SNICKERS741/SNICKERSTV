@@ -473,8 +473,8 @@ https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8
 http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1 tvg-id="MCMTop.ru@SD" group-title="Музыка",MCM Top (576p)
 http://46.32.176.50/mcmtop/index.m3u8
-#EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV (576p)
-http://31.148.5.241/kanal_20/index.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV 
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/grLTjaTKnwG4dYhCSNY_qQ/1799252478/df6fe73494a26f74da51573fd97b9baa/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV (576p)
 http://46.32.176.50/muztv/index.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV (576p)
@@ -484,7 +484,7 @@ http://stream.mcquack.net/86/index.m3u8
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV (576p)
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" group-title="Музыка",Muz-TV
-https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-330.m9.rutube.ru/grLTjaTKnwG4dYhCSNY_qQ/1799252478/df6fe73494a26f74da51573fd97b9baa/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" group-title="Музыка",Muzhskoe kino (576p)
 http://stream.mcquack.net/107/index.m3u8
 #EXTINF:-1 tvg-id="365daysTV.ru@SD" group-title="Познавательные",365 days TV (576p)
