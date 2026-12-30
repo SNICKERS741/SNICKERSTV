@@ -8,7 +8,7 @@ https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-320.m9.rutube.ru/eXgTBSUUjP
 #EXTINF:-1 tvg-id="NTV.ru@HD" group-title="Федеральные",НТВ
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=QO8dqQF02r3VkGA1Cdd9zw&e=2098630614&scheme=https
 #EXTINF:-1 tvg-id="Channel5.ru@SD" group-title="Федеральные",Пятый канал
-http://31.148.5.241/kanal_5/index.m3u8
+https://edge08d.mediavitrina.ru/hls-livef7/5tv/tracks-v5a1/mono.ts.m3u8?token=v2.W0M203smQKc7tXZBMrdXzgLPSVD7psgDAueue9Si5YI.cLf8N6kEJvWSBAUBFwGaOLT0Hzx6YNnywfjlUlVKHoY.1799256416.973d01725c1b8c775f10f732c514aaec
 #EXTINF:-1 tvg-name="Россия 24" group-title="Федеральные",Россия 24
 https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-425.ntv.rutube.ru/WY_8tqoR7Wp4feTAWahzSg/1799246720/ad6ba2e9e587406b29978b861b7b7dd1/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="RENTV.ru@SD" group-title="Федеральные",РЕН ТВ
