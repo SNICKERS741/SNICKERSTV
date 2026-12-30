@@ -24,7 +24,7 @@ https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1 tvg-id="Mir.ru@HD",МИР
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="2x2.ru@SD",2x2
-http://176.118.197.101/2x2/index.m3u8
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=mt_LIQZdiI3n3XJc2g5BuQ&e=2098629882&scheme=https
 #EXTINF:-1 tvg-id="Solnce.ru@SD",Солнце
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ru@SD",Nickelodeon
