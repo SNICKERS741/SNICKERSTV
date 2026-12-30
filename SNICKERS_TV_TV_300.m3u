@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Cartoon Network" group-title="Детские",Cartoon Network
-https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/d9RN6jEYWiL28WIDmZ-a1A/1799239604/d2119cfb95146b3983cf05c1fe35e66f/576p_stream.m3u8
 #EXTINF:-1 tvg-id="ChannelOne.ru@HD" group-title="Федеральные",Первый канал
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=1gKPyKtITEgiqdPEWn_A_Q&e=2098630325&scheme=https
 #EXTINF:-1 tvg-id="Russia1.ru@HD" group-title="Федеральные",Россия 1
@@ -169,6 +167,8 @@ https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/_8uYGz4rp
 https://stream8.cinerama.uz/1502/playlist.m3u8
 #EXTINF:-1 tvg-id="NickJr.ru@SD" group-title="Детские",Nick Jr.
 http://stream.mcquack.net/220/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Детские",Cartoon Network
+https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/d9RN6jEYWiL28WIDmZ-a1A/1799239604/d2119cfb95146b3983cf05c1fe35e66f/576p_stream.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani (576p)
 http://46.32.176.50/anitv/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani (576p)
