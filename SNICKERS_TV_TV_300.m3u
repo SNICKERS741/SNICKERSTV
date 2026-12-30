@@ -103,8 +103,8 @@ http://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
 #EXTINF:-1 tvg-id="2x2.ru@SD" group-title="Развлекательные",2x2 SD (576p)
 http://stream.mcquack.net/187/index.m3u8
-#EXTINF:-1 tvg-id="Che.ru@SD" group-title="Развлекательные",Che! (576p)
-http://176.118.197.101/Che/index.m3u8
+#EXTINF:-1 tvg-id="Che.ru@SD" group-title="Развлекательные",Che!
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/FL4WOP9zvrx5BWk3H4w_ZA/1799258243/5bbff90167d1b1d88fda92376ec7a651/576p_stream.m3u8
 #EXTINF:-1 tvg-id="Che.ru@SD" group-title="Развлекательные",Che! (576p)
 http://flussonic.linkintel.ru/che/index.m3u8
 #EXTINF:-1 tvg-id="FashionLifeStyle.ru@SD" group-title="Развлекательные",Fashion&LifeStyle (1080p)
