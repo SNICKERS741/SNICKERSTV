@@ -488,7 +488,7 @@ https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="365daysTV.ru@SD" group-title="Познавательные",365 days TV (576p)
 https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.ru@SD" group-title="Познавательные",Animal Planet (1080p)
-http://stream.mcquack.net/114/index.m3u8
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-405.ntv.rutube.ru/YwB79wxVbK1gE9Y9o1Lkgw/1799243507/4004c8f6817b9ae1bd0d418905ae2b02/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="BigPlanet.ru@SD" group-title="Познавательные",Big Planet (576p)
 https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Dikayaokhota.ru@HD" group-title="Познавательные",Dikaya okhota HD (1080p)
@@ -496,7 +496,7 @@ http://stream.mcquack.net/274/index.m3u8
 #EXTINF:-1 tvg-id="Dikayarybalka.ru@HD" group-title="Познавательные",Dikaya rybalka HD (1080p)
 http://stream.mcquack.net/275/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.ru@SD" group-title="Познавательные",Discovery Channel (1080p)
-http://stream.mcquack.net/177/index.m3u8
+https://river-3-353.rtbcdn.ru/stream/genetta-312.m9.rutube.ru/yh2pOc2KGj0nQEZHzPNX1w/1799243851/6422d62f7e1f87bc3aec45b462cd89ea/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru@SD" group-title="Познавательные",Doctor (576p)
 http://178.134.1.158:8081/doktor/index.m3u8
 #EXTINF:-1 tvg-id="Doctor.ru@SD" group-title="Познавательные",Doctor (576p)
@@ -513,8 +513,12 @@ https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/XQBo-bpGtT
 http://stream.mcquack.net/298/index.m3u8
 #EXTINF:-1 tvg-id="FoodTime.ru@SD" group-title="Познавательные",FoodTime (1080p)
 http://stream.mcquack.net/216/index.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="Познавательные",TLC
+https://river-3-347.rtbcdn.ru/stream/genetta-425.ntv.rutube.ru/xHC4IODGnCybmJS66epzdw/1799243933/7c3d1a4cc0b4dff1176aa2dbb0b90000/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="InvestigationDiscovery.ru@SD" group-title="Познавательные",Investigation Discovery (1080p)
 http://stream.mcquack.net/205/index.m3u8
+#EXTINF:-1 tvg-name="ID Xtra" group-title="Познавательные",ID Xtra
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/Q41tayEz0vQnfK7LHx6kQg/1799243659/a91d58870b9a0d23b2309d020ac4b354/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Istoriya.ru@SD" group-title="Познавательные",Istoriya (576p)
 https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="KulinarTV.ru@SD" group-title="Познавательные",Kulinar TV (576p)
@@ -524,21 +528,21 @@ http://stream.mcquack.net/124/index.m3u8
 #EXTINF:-1 tvg-id="MoyaPlaneta.ru@SD" group-title="Познавательные",Moya Planeta (576p)
 https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="NationalGeographic.ru@SD" group-title="Познавательные",National Geographic (1080p)
-http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-313.m9.rutube.ru/HI0LPtXhB8jmybdiltL7mQ/1799243325/2619fc295c16585ef018041d88f14db0/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.ru@SD" group-title="Познавательные",National Geographic (576p)
 http://stream.mcquack.net/116/index.m3u8
 #EXTINF:-1 tvg-id="NationalGeographic.ru@SD" group-title="Познавательные",National Geographic (576p)
 https://fs.uplink.kz/nat_geo/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="NationalGeographicWild.ru@SD" group-title="Познавательные",National Geographic Wild (576p)
 https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="NationalGeographicWild.ru@HD" group-title="Познавательные",National Geographic Wild HD
-http://178.76.68.60:7442/50/mpegts
+#EXTINF:-1 tvg-id="NationalGeographicWild.ru@HD" group-title="Познавательные",National Geographic Wild FHD
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-425.ntv.rutube.ru/xbKI58J6k35bfiGlFSf23A/1799243423/c11af26c0ab831ce6c37a4888056479b/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru@SD" group-title="Познавательные",Nauka (576p)
 http://stream.mcquack.net/125/index.m3u8
 #EXTINF:-1 tvg-id="Ohotnikirybolov.ru@SD" group-title="Познавательные",Ohotnik i rybolov (576i)
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Ohotnikirybolov.ru@HD" group-title="Познавательные",Ohotnik i rybolov HD (1080p)
-http://stream.mcquack.net/194/index.m3u8
+https://river-m9-comc-d3102.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/pV9kXyVfzlaDAY9_Q_bb_A/1799244089/1da5d92af8c55b16241f1eb12a27f00c/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" group-title="Познавательные",Okhota i rybalka (576p)
 http://stream.mcquack.net/155/index.m3u8
 #EXTINF:-1 tvg-id="Okhotairybalka.ru@SD" group-title="Познавательные",Okhota i rybalka
