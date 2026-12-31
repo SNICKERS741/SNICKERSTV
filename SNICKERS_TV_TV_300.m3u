@@ -637,3 +637,17 @@ http://stream.mcquack.net/364/index.m3u8
 http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 tvg-id="Bober.ru@SD" group-title="Разное",Bober (576p)
 https://fs.uplink.kz/bober/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Европа Плюс" group-title="Радио" radio="true",Европа Плюс
+https://hls-01-regions.emgsound.ru/11_spb/112/playlist.m3u8
+#EXTINF:-1 tvg-name="Радио Рекорд" group-title="Радио" radio="true",Радио Рекорд
+https://hls-01-radiorecord.hostingradio.ru/record/112/playlist.m3u8
+#EXTINF:-1 tvg-name="DFM" group-title="Радио" radio="true",DFM
+https://hls-01-dfm.hostingradio.ru/dfm/96/playlist.m3u8
+#EXTINF:-1 tvg-name="Vice City DFM" group-title="Радио" radio="true",Vice City DFM
+https://turbo-stream.ru/t/gta-vice-city-fm/128k.m3u8
+#EXTINF:-1 tvg-name="Flash DFM" group-title="Радио" radio="true",Flash DFM
+https://turbo-stream.ru/t/gta-flash-fm/128k.m3u8
+#EXTINF:-1 tvg-name="The Chamber" group-title="Радио" radio="true",The Chamber
+https://turbo-stream.ru/t/gta-the-chamber-106-6/128k.m3u8
+#EXTINF:-1 tvg-name="Ретро FM" group-title="Радио" radio="true",Ретро FM
+https://hls-01-regions.emgsound.ru/12_spb/playlist.m3u8
