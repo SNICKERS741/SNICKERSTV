@@ -445,6 +445,8 @@ https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="vijuPlusSport.ru@HD" group-title="Спорт",viju+ Sport HD (1080p)
 http://46.53.200.153:7777/play/a01l/index.m3u8
+#EXTINF:-1 tvg-id="1HDMusicTelevision.ru@SD" group-title="Музыка",1HD Music Television 
+https://tvcdnpotok.com/CsGBmVU3B6ZyyrkhmNUEZQ/122/1798728382/index.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@HD" group-title="Музыка",1HD Music Television (1080p)
 http://176.118.197.101/1HD/index.m3u8
 #EXTINF:-1 tvg-id="1HDMusicTelevision.ru@SD" group-title="Музыка",1HD Music Television (1080p)
