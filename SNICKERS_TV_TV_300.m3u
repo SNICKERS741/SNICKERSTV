@@ -11,6 +11,12 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=QO
 https://edge08d.mediavitrina.ru/hls-livef7/5tv/tracks-v5a1/mono.ts.m3u8?token=v2.W0M203smQKc7tXZBMrdXzgLPSVD7psgDAueue9Si5YI.cLf8N6kEJvWSBAUBFwGaOLT0Hzx6YNnywfjlUlVKHoY.1799256416.973d01725c1b8c775f10f732c514aaec
 #EXTINF:-1 tvg-name="Россия 24" group-title="Федеральные",Россия 24
 https://edge01r.mediavitrina.ru/hls-livef5/russia24/tracks-v5a1/mono.ts.m3u8?token=v2.KA8HePBg_XIYzl-ZCqDfExr1xegNdIejQisHOuyQuYw.fubHdZbhA6B8lOPJ3LRle8WldI0d_g4Z1ieN8F7Hfdw.1799334098.954d07fbd33bc744a080dabbd226d896
+#EXTINF:-1 tvg-name="Карусель" group-title="Федеральные",Карусель
+https://edge07r.mediavitrina.ru/hls-livef8/karuselhd/tracks-v5a1/mono.ts.m3u8?token=v2.uN0JUg-YlzrX4pC_hJgRx_QzBxCQFtp_6oGS-mQX1KM.TRwPkrP2G9IpPddpogxHxLFHaQnUejs09RDMIaH6nP4.1799313291.442ad1d215881b312396a62d66587e36
+#EXTINF:-1 tvg-name="ОТР" group-title="Федеральные",ОТР
+https://edge07r.mediavitrina.ru/hls-livef6/otr_0/tracks-v5a1/mono.ts.m3u8?token=v2.HMGgR0bZoQTwjHGLAPMncbB6d_eF_O553TaFY4w5Pr8.ljtQR8aNSezY1XRSPSHTnk6VLlhCwkaGPl1FlsZmOJc.1799313368.3481375fba51d5b1953ba88152dc8e8c
+#EXTINF:-1 tvg-name="ТВ Центр" group-title="Федеральные",ТВЦ
+https://edge06r.mediavitrina.ru/hls-livef6/tvc/tracks-v5a1/mono.ts.m3u8?token=v2.k4o9hJy8b_QMXLaMJow8hXgPGetkiYFh_IUy3IN6L5M.TKioY0NHYgNVAf77AUTWgg-uBEye1S5ay9N0gI_Bov8.1799313479.235b7a55a575ce8cd5b6a0005cb34ccc
 #EXTINF:-1 tvg-id="RENTV.ru@SD" group-title="Федеральные",РЕН ТВ
 https://edge01r.mediavitrina.ru/hls-livef6/ren-tv/tracks-v5a1/mono.ts.m3u8?token=v2.UbokL9q7TLtYm-XrXeAW2xRnvdAIm__ZR866HOwo9kw.hZJM75T1EhOJE24jHsmODixkvDid91M0FKdFuOA7s_4.1799257184.e1ad877bf53e6753105e10da1e434552
 #EXTINF:-1 tvg-id="STS.ru@HD" group-title="Федеральные",СТС
