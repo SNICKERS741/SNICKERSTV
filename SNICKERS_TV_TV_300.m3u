@@ -10,7 +10,7 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=QO
 #EXTINF:-1 tvg-id="Channel5.ru@SD" group-title="Федеральные",Пятый канал
 https://edge08d.mediavitrina.ru/hls-livef7/5tv/tracks-v5a1/mono.ts.m3u8?token=v2.W0M203smQKc7tXZBMrdXzgLPSVD7psgDAueue9Si5YI.cLf8N6kEJvWSBAUBFwGaOLT0Hzx6YNnywfjlUlVKHoY.1799256416.973d01725c1b8c775f10f732c514aaec
 #EXTINF:-1 tvg-name="Россия 24" group-title="Федеральные",Россия 24
-https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-425.ntv.rutube.ru/WY_8tqoR7Wp4feTAWahzSg/1799246720/ad6ba2e9e587406b29978b861b7b7dd1/1080p_stream.m3u8
+https://edge01r.mediavitrina.ru/hls-livef5/russia24/tracks-v5a1/mono.ts.m3u8?token=v2.KA8HePBg_XIYzl-ZCqDfExr1xegNdIejQisHOuyQuYw.fubHdZbhA6B8lOPJ3LRle8WldI0d_g4Z1ieN8F7Hfdw.1799334098.954d07fbd33bc744a080dabbd226d896
 #EXTINF:-1 tvg-id="RENTV.ru@SD" group-title="Федеральные",РЕН ТВ
 https://edge01r.mediavitrina.ru/hls-livef6/ren-tv/tracks-v5a1/mono.ts.m3u8?token=v2.UbokL9q7TLtYm-XrXeAW2xRnvdAIm__ZR866HOwo9kw.hZJM75T1EhOJE24jHsmODixkvDid91M0FKdFuOA7s_4.1799257184.e1ad877bf53e6753105e10da1e434552
 #EXTINF:-1 tvg-id="STS.ru@HD" group-title="Федеральные",СТС
