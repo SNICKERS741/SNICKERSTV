@@ -173,8 +173,8 @@ https://stream8.cinerama.uz/1502/playlist.m3u8
 http://stream.mcquack.net/220/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" group-title="Детские",Cartoon Network
 https://river-3-348.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/d9RN6jEYWiL28WIDmZ-a1A/1799239604/d2119cfb95146b3983cf05c1fe35e66f/576p_stream.m3u8
-#EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani (576p)
-http://46.32.176.50/anitv/index.m3u8
+#EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani
+https://tvcdnpotok.com/946KlqkQTsz439D-RwELKA/190/1798727551/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani (576p)
 http://flussonic.linkintel.ru/Ani/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" group-title="Детские",Ani (576p)
@@ -183,6 +183,10 @@ http://stream.mcquack.net/306/index.m3u8
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru@SD" group-title="Детские",Baby Time (576p)
 https://fs.uplink.kz/baby_time/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Мама" group-title="Детские",Мама
+https://tvcdnpotok.com/mPOaduz6dTQx7ugzyotp_A/194/1798727816/index.m3u8
+#EXTINF:-1 tvg-name="В гостях у сказки" group-title="Детские",В гостях у сказки
+https://tvcdnpotok.com/mIeifHzJ4mtADnFfO_q8SQ/550/1798727922/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@Plus4" group-title="Детские",Carousel (720p)
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Детские",Carousel (576p)
@@ -201,6 +205,8 @@ https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-411.ntv.rutube.ru/tslH3BGRn
 https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-314.m9.rutube.ru/HNaDzWvJPBNXX-eI7yuFrg/1799241639/b3019a8983105f5e33f038246f860c32/1080p_stream.m3u8
 #EXTINF:-1 tvg-id="CarouselInternational.ru@SD" group-title="Детские",Carousel International (576p)
 https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-name="Детский" group-title="Детские",Детский
+https://tvcdnpotok.com/FmE3BSgQMtFl-zG3H7HySQ/102/1798727650/index.m3u8
 #EXTINF:-1 tvg-name="Смайл ТВ" group-title="Детские",Смайл ТВ
 https://river-ntv-comc-d403.rtbcdn.ru/stream/genetta-304.m9.rutube.ru/H1nMhuWp4WKo4p2SOy1CkA/1799250358/2f052691c75d72b3ed7f3c33ea956a41/720p_stream.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Детские",Carousel SD (576p)
@@ -246,7 +252,7 @@ https://stream8.cinerama.uz/1440/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="NickJr.ru@SD" group-title="Детские",Nick Jr. (576p)
 https://stream8.cinerama.uz/1501/playlist.m3u8
 #EXTINF:-1 tvg-id="O.ru@SD" group-title="Детские",O! (576p)
-http://stream.mcquack.net/60/index.m3u8
+https://tvcdnpotok.com/koyHYVnE2cAGjIsmsXFC7g/2047/1798727765/index.m3u8
 #EXTINF:-1 tvg-id="O.ru@International" group-title="Детские",O! International (720p)
 http://88.212.15.50/live/test_telekanal_o/playlist.m3u8
 #EXTINF:-1 tvg-id="RUTVKids.ru@SD" group-title="Детские",RU.TV Kids (720p)
